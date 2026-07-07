@@ -1,0 +1,14 @@
+{
+  "name": "sailesh-mallick-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Single-file advisory landing page for Sailesh Mallick — AI, tech, brand & growth.",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "tsc",
+    "serve": "python -m http.server 4321"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0"
+  }
+}

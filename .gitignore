@@ -1,0 +1,12 @@
+# dependencies
+node_modules/
+
+# compiled TS output (inlined into index.html by hand)
+src/*.js
+src/*.js.map
+
+# editor / OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
